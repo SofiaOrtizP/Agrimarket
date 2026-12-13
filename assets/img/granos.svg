@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" preserveAspectRatio="xMidYMid slice">
+  <defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe3c4"/><stop offset="1" stop-color="#a9c98e"/></linearGradient></defs>
+  <rect width="640" height="280" fill="url(#c)"/>
+  <path d="M0 150c80-40 160-40 240-10s170 30 260-10 100-20 140-5v155H0z" fill="#7fa95f"/>
+  <rect y="205" width="640" height="75" fill="#a07b4f"/>
+  <path d="M170 215c-10-60 5-100 40-110 10-14 60-14 70 0 35 10 50 50 40 110z" fill="#d8b878"/>
+  <path d="M207 105c10 10 60 10 72 0" stroke="#a07b4f" stroke-width="5" fill="none"/>
+  <g fill="#F0BA19"><ellipse cx="380" cy="215" rx="7" ry="11"/><ellipse cx="400" cy="222" rx="7" ry="11"/><ellipse cx="420" cy="214" rx="7" ry="11"/><ellipse cx="440" cy="223" rx="7" ry="11"/><ellipse cx="392" cy="236" rx="7" ry="11"/><ellipse cx="415" cy="238" rx="7" ry="11"/><ellipse cx="460" cy="216" rx="7" ry="11"/><ellipse cx="365" cy="230" rx="7" ry="11"/></g>
+  <path d="M410 120c-6 30-6 60 0 85M410 150c-20-6-32-18-36-34M410 150c20-6 32-18 36-34" stroke="#4E7E3A" stroke-width="5" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AgriMarket · Del campo a tus manos</title>
+  <meta name="description" content="AgriMarket: compra directa de productos agrícolas a pequeños productores, sin intermediarios.">
+  <meta name="theme-color" content="#FEF9E0">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+  <link rel="preload" href="fonts/inria-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="inner brandbar">
+      <a class="brand" href="#/"><img src="assets/img/logo.svg" alt="" width="32" height="32"><span>AgriMarket</span></a>
+      <nav class="nav" id="nav" aria-label="Principal"></nav>
+    </div>
+    <div class="appbar" id="appbar"></div>
+  </header>
+  <div class="menu" id="menu" role="dialog" aria-label="Mi cuenta" hidden></div>
+  <main id="contenido" tabindex="-1"><div class="loading" role="status">Cargando AgriMarket…</div></main>
+  <footer class="site-footer">
+    <div class="inner"><span>AgriMarket · Del campo a tus manos</span><span>Compra local. Cultiva comunidad.</span></div>
+  </footer>
+  <div class="demo-strip" role="note">
+    Prototipo académico en modo demostración: los datos de ejemplo están marcados como «Demo» y se guardan solo en este navegador. Una solicitud de compra inicia el contacto; no es un pago ni una entrega confirmada.
+    <button type="button" class="btn btn-ghost btn-sm" id="reset-demo">Restablecer datos de demostración</button>
+  </div>
+  <nav class="tabbar" id="tabbar" aria-label="Navegación móvil"></nav>
+  <div class="toast-region" aria-live="polite" aria-atomic="true" id="toast"></div>
+  <noscript><p style="padding:16px">AgriMarket necesita JavaScript para funcionar.</p></noscript>
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
